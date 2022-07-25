@@ -1,6 +1,6 @@
 # Debugging pywb
 
-[pywb] is a state of the art recording and replay tool for web archives that are stored as WARC data. SUL have acquired WARC data from multiple sources such as the California Digital Library and [Archive-It] and also by using "crawling" tools such as [httrack], [wget], [Heretrix], [Webrecorder] and [ArchiveWeb.page]. Given that these services and tools can perform collection in slightly different ways it is not uncommon to encounter inconsistencies in replay. The source of these problems can often be difficult to diagnose. This document provides a guide to what causes some of these errors, and also provides some tips on how to debug them.
+[pywb](https://pywb.readthedocs.io/en/latest/) is a state of the art recording and replay tool for web archives that are stored as WARC data. SUL have acquired WARC data from multiple sources such as the California Digital Library and [Archive-It] and also by using "crawling" tools such as [httrack], [wget], [Heretrix], [Webrecorder] and [ArchiveWeb.page]. Given that these services and tools can perform collection in slightly different ways it is not uncommon to encounter inconsistencies in replay. The source of these problems can often be difficult to diagnose. This document provides a guide to what causes some of these errors, and also provides some tips on how to debug them.
 
 ## Types of Problems
 
